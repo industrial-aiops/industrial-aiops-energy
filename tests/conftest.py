@@ -43,6 +43,17 @@ def isolated_iaiops_home(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> Ite
     """
     monkeypatch.setenv("IAIOPS_HOME", str(tmp_path))
     monkeypatch.delenv("OT_AIOPS_HOME", raising=False)
+    # These roots are bound at import time and do not follow IAIOPS_HOME.
+    # Mirrored base tools must not read the operator's config or encrypted store.
+    from iaiops.core.runtime import config, secretstore
+
+    monkeypatch.setenv("IAIOPS_CONFIG", str(tmp_path / "config" / "config.yaml"))
+    monkeypatch.setattr(config, "CONFIG_DIR", tmp_path / "config")
+    monkeypatch.setattr(config, "CONFIG_FILE", tmp_path / "config" / "config.yaml")
+    monkeypatch.setattr(secretstore, "CONFIG_DIR", tmp_path)
+    monkeypatch.setattr(secretstore, "SECRETS_FILE", tmp_path / "secrets.enc")
+    monkeypatch.setattr(secretstore, "LEGACY_ENV_FILE", tmp_path / ".env")
+    monkeypatch.setattr(secretstore, "_cached", None)
     _reset_governance_singletons()
     yield tmp_path
     _reset_governance_singletons()

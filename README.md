@@ -18,8 +18,8 @@ normalized ISA-95/18.2 model), and MCP server infrastructure — this repo only 
 the three energy connectors + their session builders + MCP tools. Read-first: no
 control-direction writes are exposed.
 
-Local compatibility with `iaiops` 0.34.0 was checked on 2026-11-14: 99 tests passed;
-three native protocol tests skipped on macOS. See [verification details](docs/VERIFICATION.md).
+Local compatibility with published `iaiops` 0.37.0 was checked on 2026-12-27:
+100 tests passed; three native protocol tests skipped on macOS. See [verification details](docs/VERIFICATION.md).
 
 ## MCP directory overview
 
@@ -34,7 +34,7 @@ stdio; native-library installation requirements and protocol verification differ
 by platform. These capabilities do not imply certification or validation against
 every IED or RTU. See [Glama listing text](docs/GLAMA.md).
 
-Current release: **0.2.1** (requires `iaiops>=0.29.0,<1.0`; 0.2.0 release tested against `iaiops` 0.31.0; 0.2.1 compatibility checked against 0.34.0). On the wire: **80 tools, 75 read-only, 0 destructive** (the energy connectors plus the base brain tools mounted on this server). New in 0.2.0 — every MCP call on
+Current release: **0.2.1** (requires `iaiops>=0.29.0,<1.0`; 0.2.0 release tested against `iaiops` 0.31.0; 0.2.1 compatibility checked against 0.37.0). With that base: **82 tools, 77 read-only, 0 destructive** (the energy connectors plus the base brain tools mounted on this server). New in 0.2.0 — every MCP call on
 this server is audited with **which front-end and which client made it** (`origin=mcp`, the
 client's self-reported name, one id per connection); before this, calls here reached the trail
 as origin *unknown*. **Upgrade note:** `iaiops` 0.29 hashes those fields into the audit chain,
