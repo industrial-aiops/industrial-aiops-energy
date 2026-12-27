@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## Unreleased
 
+- Refresh the development lock and CI compatibility target to published iaiops
+  0.37.0; keep package version and supported dependency range unchanged.
+- Confine imported configuration and encrypted-store paths, including the store
+  cache, to each test fixture. Add a synthetic-store regression that checks paths
+  before opening files.
+- Record 100 passing local tests, three explicitly unrun native tests, and the
+  current 82-tool surface with that base in `docs/VERIFICATION.md`.
+
 ## 0.2.1 — 2026-11-14
 
 - Clarify the Energy MCP directory description and native-library limitations.

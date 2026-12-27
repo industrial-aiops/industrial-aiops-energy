@@ -328,7 +328,7 @@ wheels = [
 
 [[package]]
 name = "iaiops"
-version = "0.34.0"
+version = "0.37.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "cryptography" },
@@ -338,9 +338,9 @@ dependencies = [
     { name = "rich" },
     { name = "typer" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/f3/77/5baa2b0d7021ac993c13d8ec2d4edee30ff1c463f3523f42e2ebd15d44ea/iaiops-0.34.0.tar.gz", hash = "sha256:95c5142bb40a7ba7d19e727539aa8f78f266f3227885df9f7df678c91086179c", size = 2343641, upload-time = "2026-11-09T12:58:01.1Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/c0/89/225dd74ea4e8bc61a77a732a9402a1795baa38ff0a748936916930622b63/iaiops-0.37.0.tar.gz", hash = "sha256:8c65ea5d3f713d336ea825c8f05a2d19ee8132753227853d1722cf66d1148683", size = 2699927, upload-time = "2026-12-13T11:02:08.861Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/b7/5c/43fb137ba85df510709fd741084906d41fc8e0be13faeab371f52007b757/iaiops-0.34.0-py3-none-any.whl", hash = "sha256:22f2d868960cb21402eb3da09700ec8939918e64403f18529d310e6d78c71a25", size = 1244267, upload-time = "2026-11-09T12:57:59.23Z" },
+    { url = "https://files.pythonhosted.org/packages/7b/c0/3fd6f8ac899628c276bce138b01c451bcba88006b4afcf461fc4c727ec12/iaiops-0.37.0-py3-none-any.whl", hash = "sha256:a20f99876c8b38e6a2604cb7e5001ccbcab468c2e17c522497a21e2a84d7d512", size = 1275022, upload-time = "2026-12-13T11:02:06.835Z" },
 ]
 
 [[package]]
